@@ -1,0 +1,45 @@
+# GoLogin proxy setup: Brazilian mobile proxy (proxys.app)
+
+[Português](README.md)
+
+How to replace GoLogin's free proxy with a dedicated Brazilian Mobile Proxy: profile fields, verification, and why shared proxies don't fit important accounts.
+
+Quick checklist below. The full step-by-step guide: **[Mobile Proxy in GoLogin: using your own proxy](https://proxys.app/en/blog/proxy-no-gologin)**.
+
+## Step by step
+
+- Connection type: SOCKS5 or HTTP, matching your Mobile Proxy.
+- Host and port: as shown in My Proxies.
+- Login and password: your proxy authentication credentials.
+
+## Checklist
+
+- Profile using your proxy, not GoLogin's free one.
+- Check showing a Brazilian IP.
+- Timezone and language matching Brazil.
+- One dedicated proxy per profile and rotation between sessions.
+
+## Plans
+
+| Plan | Price | Bandwidth |
+|---|---|---|
+| Daily | $4.99 | Unlimited |
+| Weekly | $23.99 | Unlimited |
+| Monthly | $67.99 | Unlimited, with on-demand IP rotation |
+| Pay-as-you-go | from $0.99 | Limited to the GB purchased |
+
+Card or Pix, active within minutes. Prices as of December 2026; current prices at [proxys.app/en/plans](https://proxys.app/en/plans).
+
+## Other repositories
+
+- **Languages:** [Python](https://github.com/Proxys-app/proxy-api-python) · [Node.js](https://github.com/Proxys-app/proxy-api-node) · [PHP](https://github.com/Proxys-app/proxy-api-php) · [Go](https://github.com/Proxys-app/proxy-api-go) · [Java](https://github.com/Proxys-app/proxy-api-java) · [C#](https://github.com/Proxys-app/proxy-api-csharp) · [cURL](https://github.com/Proxys-app/proxy-api-curl)
+- **Antidetect browsers:** [AdsPower](https://github.com/Proxys-app/proxy-adspower) · [BitBrowser](https://github.com/Proxys-app/proxy-bitbrowser) · [DICloak](https://github.com/Proxys-app/proxy-dicloak) · [Dolphin Anty](https://github.com/Proxys-app/proxy-dolphin-anty) · [GeeLark](https://github.com/Proxys-app/proxy-geelark) · [GoLogin](https://github.com/Proxys-app/proxy-gologin) · [HideMyAcc](https://github.com/Proxys-app/proxy-hidemyacc) · [Incogniton](https://github.com/Proxys-app/proxy-incogniton) · [ixBrowser](https://github.com/Proxys-app/proxy-ixbrowser) · [Kameleo](https://github.com/Proxys-app/proxy-kameleo) · [Linken Sphere](https://github.com/Proxys-app/proxy-linken-sphere) · [MoreLogin](https://github.com/Proxys-app/proxy-morelogin) · [Multilogin](https://github.com/Proxys-app/proxy-multilogin) · [Octo Browser](https://github.com/Proxys-app/proxy-octo-browser) · [Undetectable](https://github.com/Proxys-app/proxy-undetectable) · [Vision Browser](https://github.com/Proxys-app/proxy-vision-browser) · [VMLogin](https://github.com/Proxys-app/proxy-vmlogin)
+- **All examples:** [api-examples](https://github.com/Proxys-app/api-examples)
+
+## Support
+
+[suporte@proxys.app](mailto:suporte@proxys.app) · [Telegram](https://t.me/proxysapp_suporte) · [proxys.app](https://proxys.app/en)
+
+MIT License.
+
+GoLogin is a trademark of its respective owner; this repository is a setup guide by proxys.app.
